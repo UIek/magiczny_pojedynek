@@ -359,7 +359,7 @@ if bohater['hp'] <= 10 and i == 0:
     i += 1
 if bohater['hp'] <= 0:
     print('YOU LOST!!!!!!')
-#-----------------------------------------------------------------ZAGADKI 
+#-----------------------------------------------------------------ZAGADKI xddddd
 pytania = [
     "Choć jest duże to nigdy nie rośnie, ma korzenie...",
     "Gniazdo moje szarobure siecią jest spowite...",
