@@ -154,7 +154,7 @@ def sfinks():
         print ("Sfinks zrzuca Cię w przepaść!!!")
         print ("GAME OVER !!!")
 
-#--------------------------------------------RUNDA 1
+#--------------------------------------------RUNDA 1   
 i = 0 
 if bohater['hp'] > 0:
     print('Dochodzisz do rozstaju dróg, co wybierasz?')
