@@ -154,7 +154,7 @@ def sfinks():
         print ("Sfinks zrzuca Cię w przepaść!!!")
         print ("GAME OVER !!!")
 
-#--------------------------------------------RUNDA 1   nnn
+#--------------------------------------------RUNDA 1 
 i = 0 
 if bohater['hp'] > 0:
     print('Dochodzisz do rozstaju dróg, co wybierasz?')
@@ -359,7 +359,7 @@ if bohater['hp'] <= 10 and i == 0:
     i += 1
 if bohater['hp'] <= 0:
     print('YOU LOST!!!!!!')
-#-----------------------------------------------------------------ZAGADKI 
+#-----------------------------------------------------------------ZAGADKI xddddd
 pytania = [
     "Choć jest duże to nigdy nie rośnie, ma korzenie...",
     "Gniazdo moje szarobure siecią jest spowite...",
